@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="276" viewBox="0 52 424 138" shape-rendering="crispEdges">
+<style>text{font:10px monospace;fill:#e0b7c3;text-anchor:middle;letter-spacing:2px}.sym{font-size:9px;font-weight:bold;letter-spacing:0;fill:#ffd9a0}.rise{animation:rise 4.5s linear infinite}@keyframes rise{0%{opacity:0;transform:translateY(7px)}25%,70%{opacity:1}100%{opacity:0;transform:translateY(-8px)}}.tap{animation:tap .4s step-end infinite}.tap2{animation:tap .4s step-end -.2s infinite}@keyframes tap{50%{transform:translateY(-1px)}}.blink{opacity:0;animation:blink 4s step-end infinite}@keyframes blink{0%{opacity:0}95%{opacity:1}}.steam{animation:steam 3s linear infinite}@keyframes steam{0%{opacity:0;transform:translateY(3px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-6px)}}.cloud{animation:drift 16s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(-8px)}to{transform:translateX(12px)}}.star{animation:twinkle 3s step-end infinite}@keyframes twinkle{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+
+<path id="c" d="M0 10v-4h5v-3h5v-3h9v3h5v3h7v4z"/>
+<clipPath id="pane">
+<rect x="34" y="70" width="170" height="80"/></clipPath>
+<clipPath id="r">
+<rect y="52" width="424" height="138" rx="7" shape-rendering="auto"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect x="0" y="0" width="424" height="190" fill="#463150"/>
+<rect x="0" y="172" width="424" height="18" fill="#2a1c2e"/>
+<rect x="0" y="172" width="424" height="2" fill="#1f1424"/>
+<g clip-path="url(#pane)">
+<rect x="34" y="70" width="170" height="80" fill="#171030"/>
+<rect x="34" y="100" width="170" height="50" fill="#2a1c44"/>
+<rect x="46" y="80" width="1.5" height="1.5" fill="#fff" class="star" style="animation-delay:-0.0s"/>
+<rect x="70" y="74" width="1.5" height="1.5" fill="#fff" class="star" style="animation-delay:-0.7s"/>
+<rect x="98" y="86" width="1.5" height="1.5" fill="#fff" class="star" style="animation-delay:-1.4s"/>
+<rect x="132" y="77" width="1.5" height="1.5" fill="#fff" class="star" style="animation-delay:-2.1s"/>
+<rect x="150" y="90" width="1.5" height="1.5" fill="#fff" class="star" style="animation-delay:-2.8s"/>
+<rect x="194" y="76" width="1.5" height="1.5" fill="#fff" class="star" style="animation-delay:-3.5s"/>
+<path fill="#f6e3e8" transform="translate(178 85) scale(.55) translate(-373 -29)" d="M368 14h10v2h4v3h3v4h2v10h-2v4h-3v3h-4v2h-10v-2h-4v-3h-3v-4h-2v-10h2v-4h3v-3h4z"/>
+<g class="cloud" fill="#3d2b55">
+<use href="#c" x="48" y="74"/>
+<use href="#c" x="130" y="84"/></g>
+<path fill="#583d74" transform="translate(0 12)" d="M34 150V108h18V80h12V98h22V112h16V86h14V104h24V76h12V96h20V110h18V84h14V150z"/>
+<g transform="translate(0 14)">
+<path fill="#241636" d="M26 150V102h18V120h30V96h16V112h24V122h34V106h18V118h28V92h14V150z"/>
+<path fill="#ffd9a0" d="M36 106h2v3h-2zM36 120h2v3h-2zM78 100h2v3h-2zM84 100h2v3h-2zM78 107h2v3h-2zM84 107h2v3h-2zM78 121h2v3h-2zM84 121h2v3h-2zM94 116h2v3h-2zM100 116h2v3h-2zM106 116h2v3h-2zM94 123h2v3h-2zM100 123h2v3h-2zM106 123h2v3h-2zM152 110h2v3h-2zM158 110h2v3h-2zM152 117h2v3h-2zM158 117h2v3h-2zM198 96h2v3h-2zM198 110h2v3h-2zM198 117h2v3h-2z"/></g></g>
+<rect x="34" y="70" width="170" height="80" fill="none" stroke="#c9a7b4" stroke-width="4"/>
+<rect x="117.5" y="70" width="3" height="80" fill="#c9a7b4"/>
+<rect x="34" y="93" width="170" height="2" fill="#c9a7b4"/>
+<rect x="28" y="150" width="182" height="5" fill="#c9a7b4"/>
+<rect x="12" y="64" width="214" height="3" fill="#5e3b47"/>
+<path fill="#80496a" d="M16 67h30v31h-4v10h-4v8h-6v6h4v8h3v10h3v24H16zM222 67h-30v31h4v10h4v8h6v6h-4v8h-3v10h-3v24h26z"/>
+<rect x="23" y="70" width="2.5" height="44" fill="#663a54"/>
+<rect x="23" y="124" width="2.5" height="38" fill="#663a54"/>
+<rect x="33" y="70" width="2.5" height="44" fill="#663a54"/>
+<rect x="33" y="124" width="2.5" height="38" fill="#663a54"/>
+<rect x="202.5" y="70" width="2.5" height="44" fill="#663a54"/>
+<rect x="202.5" y="124" width="2.5" height="38" fill="#663a54"/>
+<rect x="212.5" y="70" width="2.5" height="44" fill="#663a54"/>
+<rect x="212.5" y="124" width="2.5" height="38" fill="#663a54"/>
+<rect x="16" y="116" width="18" height="5" fill="#ffd774"/>
+<rect x="204" y="116" width="18" height="5" fill="#ffd774"/>
+<rect x="302" y="89" width="66" height="3" fill="#5e3b47"/>
+<rect x="306" y="74" width="6" height="15" fill="#e0527a"/>
+<rect x="313" y="77" width="5" height="12" fill="#6d5a86"/>
+<rect x="319" y="73" width="6" height="16" fill="#ffd774"/>
+<path fill="#8fbf9a" d="M329 89l5-14l5 2l-5 13z"/>
+<rect x="350" y="81" width="11" height="8" fill="#fffaf6"/>
+<path fill="#6fa57e" d="M354 81v-5h-4v-4h5v3h2v-7h4v7h3v4h-7v2z"/>
+<rect x="240" y="129.0" width="7" height="32" fill="#24152a" rx="2"/>
+<rect x="242" y="159.0" width="38" height="4.5" fill="#24152a"/>
+<rect x="258" y="163.0" width="4" height="5" fill="#24152a"/>
+<rect x="247" y="168" width="27" height="2.5" fill="#24152a"/>
+<rect x="247" y="170" width="4" height="2.5" fill="#2b1418"/>
+<rect x="270" y="170" width="4" height="2.5" fill="#2b1418"/>
+<g transform="translate(236 97.0) scale(2.5)">
+<path fill="#2b1418" d="M7 0h6v1h-6zM5 1h10v1h-10zM4 2h2v1h-2zM8 2h8v1h-8zM3 3h2v1h-2zM7 3h9v1h-9zM3 4h1v1h-1zM6 4h5v1h-5zM14 4h2v1h-2zM3 5h1v1h-1zM5 5h4v1h-4zM15 5h1v1h-1zM3 6h5v1h-5zM3 7h5v1h-5zM3 8h4v1h-4zM3 9h5v1h-5zM3 10h5v1h-5zM3 11h6v1h-6zM2 12h7v1h-7zM2 13h2v1h-2zM5 13h2v1h-2zM2 14h2v1h-2zM5 14h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM2 16h3v1h-3zM2 17h2v1h-2zM3 18h2v1h-2zM4 19h1v1h-1z"/>
+<path fill="#5e302c" d="M6 2h2v1h-2zM5 3h2v1h-2zM4 4h2v1h-2zM4 5h1v1h-1zM4 13h1v1h-1zM4 14h1v1h-1zM3 15h1v1h-1z"/>
+<path fill="#f2c6ab" d="M11 4h3v1h-3zM9 5h6v1h-6zM8 6h8v1h-8zM8 7h5v1h-5zM14 7h2v1h-2zM8 8h5v1h-5zM14 8h3v1h-3zM8 9h3v1h-3zM13 9h3v1h-3zM8 10h8v1h-8zM9 11h6v1h-6zM10 12h2v1h-2z"/>
+<path fill="#2b1418" d="M13 7h1v1h-1zM13 8h1v1h-1z"/>
+<path fill="#d9a184" d="M7 8h1v1h-1zM9 12h1v1h-1zM9 13h2v1h-2z"/>
+<path fill="#e58a9a" d="M11 9h2v1h-2z"/>
+<path fill="#fffaf6" d="M7 13h2v1h-2zM11 13h2v1h-2zM6 14h8v1h-8zM5 15h10v1h-10zM5 16h4v1h-4zM10 16h5v1h-5zM4 17h5v1h-5zM11 17h5v1h-5zM5 18h5v1h-5zM12 18h5v1h-5zM5 19h6v1h-6zM16 19h2v1h-2zM5 20h13v1h-13zM5 21h9v1h-9z"/>
+<path fill="#e3ccd5" d="M9 16h1v1h-1zM9 17h2v1h-2zM10 18h2v1h-2zM11 19h5v1h-5z"/>
+<path fill="#5d5488" d="M5 22h13v1h-13zM5 23h14v1h-14zM6 24h13v1h-13zM14 25h5v1h-5zM15 26h3v1h-3zM15 27h3v1h-3zM15 28h3v1h-3z"/>
+<path fill="#2b1418" d="M15 29h5v1h-5z"/>
+<path class="blink" fill="#f2c6ab" d="M13 7h1v2h-1z"/>
+<path class="tap2" fill="#d9a184" d="M18 18h2v1h-2z"/>
+<path class="tap" fill="#f2c6ab" d="M18 19h2v2h-2z"/></g>
+<path fill="#ffd9a0" opacity=".2" d="M335 126L353 121L370 150H312z"/>
+<path fill="#cfe8ff" opacity=".12" d="M315 126L276 109.0V135.0L307 146z"/>
+<rect x="278" y="147.5" width="31" height="2.5" fill="#b9bfd0"/>
+<path fill="#b9bfd0" d="M305 148L315 123h5L310 148z"/>
+<path stroke="#cfe8ff" stroke-width="1.5" d="M305 146L314.5 123"/>
+<rect x="323" y="140" width="9" height="10" fill="#e0527a"/>
+<path fill="none" stroke="#e0527a" stroke-width="2" d="M332 142h3v5h-3"/>
+<rect x="325" y="134" width="2" height="4" fill="#fffaf6" class="steam"/>
+<rect x="329" y="131" width="2" height="4" fill="#fffaf6" class="steam" style="animation-delay:-1.5s"/>
+<rect x="347" y="147" width="15" height="3" fill="#24152a"/>
+<path fill="none" stroke="#24152a" stroke-width="2.5" d="M355 147L361 130L347 118"/>
+<path fill="#ffd774" d="M340 113l12-2l3 11l-21 5z"/>
+<rect x="272" y="150" width="100" height="5" fill="#7c4f5a"/>
+<rect x="298" y="155" width="4" height="17" fill="#5e3b47"/>
+<rect x="334" y="155" width="36" height="17" fill="#5e3b47"/>
+<rect x="337" y="158" width="30" height="1" fill="#7c4f5a"/>
+<rect x="337" y="165" width="30" height="1" fill="#7c4f5a"/>
+<rect x="348" y="160" width="8" height="2" fill="#ffd774"/>
+<rect x="348" y="167" width="8" height="2" fill="#ffd774"/>
+<text class="sym rise" style="animation-delay:-0s" x="296" y="116">&lt;/&gt;</text>
+<text class="sym rise" style="animation-delay:-1.5s" x="320" y="111">{ }</text>
+<text class="sym rise" style="animation-delay:-3s" x="288" y="103">01</text>
+<path fill="#6fa57e" d="M397 160v-8h-9v-8h6v4h3v-16h6v10h3v-5h6v9h-6v14z"/>
+<rect x="390" y="158" width="20" height="14" fill="#fffaf6"/>
+<rect x="388" y="157" width="24" height="3" fill="#fffaf6"/></g></svg>
